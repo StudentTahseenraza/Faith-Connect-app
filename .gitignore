@@ -1,4 +1,6 @@
-# Logs
+############################
+# LOGS
+############################
 logs
 *.log
 npm-debug.log*
@@ -7,18 +9,123 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+############################
+# DEPENDENCIES
+############################
+node_modules/
+.pnp/
+.pnp.js
 
-# Editor directories and files
+############################
+# BUILD OUTPUT
+############################
+dist/
+dist-ssr/
+build/
+out/
+coverage/
+
+############################
+# CACHE
+############################
+.cache/
+.eslintcache
+.vite/
+.turbo/
+.next/
+
+############################
+# ENVIRONMENT FILES
+############################
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+############################
+# OS FILES
+############################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+############################
+# EDITOR / IDE
+############################
 .vscode/*
 !.vscode/extensions.json
-.idea
-.DS_Store
+!.vscode/settings.json
+.idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
-*.sw?
+*.swp
+*.swo
+
+############################
+# TYPESCRIPT
+############################
+*.tsbuildinfo
+
+############################
+# TESTING
+############################
+coverage/
+*.lcov
+
+############################
+# REACT NATIVE
+############################
+android/.gradle/
+android/app/build/
+android/build/
+android/captures/
+android/local.properties
+ios/Pods/
+ios/build/
+ios/DerivedData/
+*.xcworkspace
+*.xcuserstate
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+############################
+# EXPO
+############################
+.expo/
+.expo-shared/
+web-build/
+
+############################
+# FASTLANE
+############################
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+############################
+# DEBUG & TEMP
+############################
+*.tmp
+*.temp
+*.bak
+*.orig
+
+############################
+# SECURITY
+############################
+*.pem
+*.key
+*.crt
+
+############################
+# MISC
+############################
+*.zip
+*.tar.gz
+*.rar
